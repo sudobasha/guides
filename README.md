@@ -22,7 +22,9 @@
 
 ### الشروحات
 
-لا توجد شروحات بعد. الشرح الأول قريبًا: نقل صورك من Google Photos إلى Immich على جهازك. كل شرح سيكون بالعربية والإنجليزية.
+- [نقل صورك من Google Photos إلى Immich على جهازك](immich/README.md#العربية)
+
+كل شرح بالعربية والإنجليزية.
 
 ### قبل أن تنفّذ أي شيء
 
@@ -54,7 +56,9 @@ The idea is simple: own your tech instead of renting it. Free software, on your 
 
 ### Guides
 
-None yet. Coming first: moving your photos from Google Photos to Immich on your own machine. Every guide will be in Arabic and English.
+- [Move your photos from Google Photos to Immich on your own machine](immich/README.md#english)
+
+Every guide is in Arabic and English.
 
 ### Before you run anything
 
