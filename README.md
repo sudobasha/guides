@@ -30,6 +30,6 @@
 
 ## تابعنا
 
-[TikTok](https://www.tiktok.com/@sudobasha) · [YouTube](https://www.youtube.com/@sudobasha) · [Instagram](https://www.instagram.com/sudobasha)
+[TikTok](https://www.tiktok.com/@sudobasha) · [YouTube](https://www.youtube.com/@sudobasha) · [Instagram](https://www.instagram.com/sudobashalab)
 
 </div>
