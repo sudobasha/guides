@@ -6,35 +6,39 @@
 
 <div dir="rtl">
 
-هنا الشرح المكتوب لفيديوهات **سودو باشا**: الخطوات والأوامر كاملة، عشان تنسخها بدل ما توقف الفيديو كل ثانيتين.
+**أنت المتحكّم، أنت في أمان.**
 
-الفكرة بسيطة: امتلك التكنولوجيا بتاعتك بدل ما تأجرها. برامج مجانية، على جهازك إنت، وبياناتك عندك.
+هنا تجد الشرح المكتوب لفيديوهات **سودو باشا**: كل الخطوات والأوامر جاهزة للنسخ، دون أن توقف الفيديو كل ثانيتين.
 
-### هتلاقي إيه في كل شرح
+الفكرة بسيطة: امتلك تقنيتك بدل أن تستأجرها. برامج مجانية، على جهازك أنت، وبياناتك بين يديك.
 
-- محتاج إيه قبل ما تبدأ
+### ماذا ستجد في كل شرح؟
+
+- ما تحتاج إليه قبل أن تبدأ
 - الخطوات والأوامر
 - التكلفة الحقيقية
-- حاجة واحدة على الأقل ما اشتغلتش معانا، وحلّها
-- إزاي ترجع لورا لو غيّرت رأيك
+- شيء واحد على الأقل لم ينجح معنا، وحلّه
+- كيف تتراجع إذا غيّرت رأيك
 
 ### الشروحات
 
-لسه مفيش. أول شرح جاي: نقل صورك من Google Photos لـ Immich على جهازك. كل شرح هيبقى بالعربي والإنجليزي.
+لا توجد شروحات بعد. الشرح الأول قريبًا: نقل صورك من Google Photos إلى Immich على جهازك. كل شرح سيكون بالعربية والإنجليزية.
 
-### قبل ما تنفّذ أي حاجة
+### قبل أن تنفّذ أي شيء
 
-- خد نسخة احتياطية الأول.
-- اقرا الأمر وافهمه قبل ما تشغّله.
-- ما تحطّش باسورد أو token في أي مكان عام، ولا حتى في Issue هنا.
+- خذ نسخة احتياطية أولًا.
+- اقرأ الأمر وافهمه قبل تشغيله.
+- لا تضع كلمة مرور أو token في أي مكان عام، ولا حتى في Issue هنا.
 
-### خطوة ما اشتغلتش؟
+### خطوة لم تنجح؟
 
-افتح [Issue](https://github.com/sudobasha/guides/issues) بالعربي أو الإنجليزي، واكتب: اسم الشرح، رقم الخطوة، ورسالة الخطأ.
+افتح [Issue](https://github.com/sudobasha/guides/issues) بالعربية أو الإنجليزية، واكتب اسم الشرح ورقم الخطوة ورسالة الخطأ.
 
 </div>
 
 ## English
+
+**You're in control. You're secure.**
 
 Written guides for the **Sudo Basha** videos: every step and command, ready to copy, so you don't have to pause the video every two seconds.
 
@@ -62,6 +66,6 @@ None yet. Coming first: moving your photos from Google Photos to Immich on your 
 
 Open an [issue](https://github.com/sudobasha/guides/issues) in Arabic or English with the guide's name, the step number and the error message.
 
-## تابعنا | Follow
+## تابعونا | Follow
 
 [TikTok](https://www.tiktok.com/@sudobasha) · [YouTube](https://www.youtube.com/@sudobasha) · [Instagram](https://www.instagram.com/sudobashalab)
