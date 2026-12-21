@@ -23,6 +23,7 @@
 ### الشروحات
 
 - [نقل صورك من Google Photos إلى Immich على جهازك](immich/README.md#العربية)
+- [سيرفر مجاني من Oracle Cloud: ماذا تحصل عليه وكيف تبدأ بأمان](oracle/README.md#العربية)
 
 كل شرح بالعربية والإنجليزية.
 
@@ -57,6 +58,7 @@ The idea is simple: own your tech instead of renting it. Free software, on your 
 ### Guides
 
 - [Move your photos from Google Photos to Immich on your own machine](immich/README.md#english)
+- [A free Oracle Cloud server: what you get and how to start safely](oracle/README.md#english)
 
 Every guide is in Arabic and English.
 
